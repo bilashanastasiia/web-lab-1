@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Git для початківців</title>
+</head>
+<body>
+    <header>
+        <h1>Git <br> для початківців</h1> 
+        <p>Матеріал для тих, хто робить перші кроки в програмуванні</p>
+        <a href="#additional">Додаткова інформація</a>
+    </header>
+    
+    <main>
+        <section>
+            <h2>Що таке Git</h2>
+            <img src="img/photo1.jpeg" alt="Схема роботи Git">
+            <p>Схема роботи Git: файли проходять шлях від робочої папки через індекс до локального та віддаленого репозиторіїв</p>
+            <p><strong>Git</strong> - це <em>система контролю версій</em>, яка запам'ятовує кожну зміну у файлах проєкту. Завдяки їй можна повернутися до будь-якої попередньої версії коду, не боячись щось зламати, а також працювати над одним проєктом разом з іншими людьми. Git створив Лінус Торвальдс у 2005 році для розробки ядра Linux.</p>
+            <p>Початківці часто плутають Git і GitHub. <mark>Git - це програма на вашому комп'ютері, а GitHub - онлайн-сервіс</mark>, де зберігаються репозиторії та відкривається доступ до них іншим людям. Git працює і без інтернету, а GitHub потрібен тоді, коли код треба опублікувати або передати команді.</p>
+        </section>
+        <section>
+            <h2>Основні команди</h2>
+            <p>Базовий робочий процес складається з чотирьох кроків:</p>
+            <ol>
+                <li><code>git init</code> - створити новий репозиторій у папці проєкту;</li>
+                <li><code>git add .</code> - додати змінені файли до індексу;</li>
+                <li><code>git commit -m "опис змін"</code> - зберегти знімок змін;</li>
+                <li><code>git push</code> - відправити коміти до віддаленого репозиторію, наприклад на GitHub.</li>
+            </ol>
+            <h3>Гілки</h3>
+            <p>Щоб працювати над новою функцією, не заважаючи основній версії коду, у Git використовують <em>гілки</em>. Кожна гілка — це окрема версія проєкту. Основна гілка називається <code>main</code> або <code>master</code>.</p>
+
+            <p>Нову гілку довго створювали командою 
+                <del>
+                    <code>git checkout -b</code>
+                </del>, а в сучасних версіях Git для цього є окрема команда 
+                <ins><code>git switch -c</code>
+                </ins>.</p>
+        </section>
+        <section id="additional">
+            <h2>Додаткова інформація</h2>
+            <p><a href="page.html">Дізнатися більше про JavaScript →</a></p>
+            <p>Офіційна документація: <a href="https://git-scm.com/" target="_blank" rel="noopener noreferrer">git-scm.com</a>.</p>
+            <p>Потренуватися з гілками можна тут: <a href="https://learngitbranching.js.org/?locale=uk" target="_blank" rel="noopener noreferrer">Learn Git Branching</a>.</p>
+            <p>Читайте також: <a href="https://code.visualstudio.com/" target="_blank" rel="noopener noreferrer">Visual Studio Code</a>.</p>
+        </section>
+    </main>
+ 
+    <footer>
+        <p>© 2026, Anastasia Bilash</p>
+    </footer>
+
+           
+</body>
+</html>
